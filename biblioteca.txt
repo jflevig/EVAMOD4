@@ -1,0 +1,8 @@
+Hamlet,Shakespeare,1623,disponible
+1984,George Orwell,1984,disponible
+El Hobbit,J.R.R. Tolkien,1937,disponible
+Los juegos del hambre,Suzanne Collins,2008,disponible
+Orgullo y Prejuicio,Jane Austen,1813,disponible
+El principito,Antoine de Saint-Ex,1943,disponible
+Cien anios de soledad,Gabriel Garcia M,1967,disponible
+Matar a un ruisenior,Harper Lee,1960,disponible
